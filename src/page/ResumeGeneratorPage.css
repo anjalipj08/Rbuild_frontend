@@ -1,0 +1,35 @@
+.d1{
+    background-image: url('https://theprovengroup.com.au/wp-content/uploads/2019/07/proven-group-resume-banner-blue.jpg');
+    height: 440px;
+    color: white;
+    padding-top: 20px;
+}
+.d2{
+    display: flex;
+    margin: 60px 100px;
+}
+.d2 div{
+    padding: 20px;
+    height: 150px;
+    margin: 10px;
+    background-color: rgba(255, 255, 255, 0.13);
+    color: white;
+    border: 1px solid white;
+    text-align: center;
+    width: 500px;
+}
+.d1 button{
+    background-color: rgba(216, 117, 117, 0);
+    color: white;
+    margin: 0px 590px;
+    font-size: larger;
+    font-weight: bolder;
+    border: none;
+    padding: 10px;
+}
+.d1 button:hover{
+    border: 1px solid white;
+    background-color: rgba(255, 255, 255, 0.13);
+    padding: 10px;
+    border-radius: 10px;
+}

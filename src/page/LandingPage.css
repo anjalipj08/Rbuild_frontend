@@ -1,0 +1,66 @@
+.s1{
+    height: 600px;
+    background-image: url('https://theprovengroup.com.au/wp-content/uploads/2018/11/proven-group-homepage-banner-1.jpg');
+    background-size:cover;
+    background-attachment: fixed;
+    padding: 200px 300px;
+    /* position: absolute;
+    overflow: hidden; */
+}
+
+.s1d1{
+    background-color: rgba(0, 0, 0, 0.541);
+    border: 1px solid white;
+    border-radius: 10px;
+    width: 700px;
+    height: 200px;
+    text-align: center;
+    padding: 30px;
+}
+.s1d1 h3{
+ color: white;
+ margin-bottom: 20px;
+}
+.s1d1 Button{
+    background-color: rgba(255, 255, 255, 0);
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.s1d1 Button:hover{
+    /* background-color: rgba(10, 2, 123, 0.728); */
+    color: white;
+    border:1px solid white;
+    border-radius: 10px;
+}
+
+.s2{
+    height: 550px;
+    padding: 50px;
+
+}
+.s2d1{
+    display: flex;
+    justify-content: space-evenly;
+    margin:20px;
+}
+.reviews{
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 500px;
+    height: 200px;
+    padding:30px;
+    margin:20px
+}
+
+.s3{
+    height: 400px;
+    background-image: url('https://theprovengroup.com.au/wp-content/uploads/2018/11/proven-group-homepage-banner-5.jpg');
+    background-size:cover ;
+    background-attachment:fixed ;
+}
+
+.s4{
+    height: 400px;
+    padding-top: 50px; 
+}
